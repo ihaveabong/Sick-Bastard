@@ -1,0 +1,1243 @@
+{
+  "status": "draft; supplier availability and artwork not verified live",
+  "products": [
+    {
+      "id": "MUSH",
+      "name": "MUSH — Black AOP Beanie",
+      "description": "Black cut-and-sew beanie with white MUSH front lettering and a small rear $ICK ₿ASTARD wordmark.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black"
+      ],
+      "url": "https://www.printful.com/custom/hats/beanies/all-over-print-beanie",
+      "placements": "Complete wrap; optional turned-up brim wrap instead, not both.",
+      "variants": [
+        {
+          "sku": "SB-MUSH-BLACK-S",
+          "color": "Black",
+          "size": "S"
+        },
+        {
+          "sku": "SB-MUSH-BLACK-M",
+          "color": "Black",
+          "size": "M"
+        },
+        {
+          "sku": "SB-MUSH-BLACK-L",
+          "color": "Black",
+          "size": "L"
+        }
+      ],
+      "artworkStatus": "original files pending import",
+      "printfulStatus": "not uploaded"
+    },
+    {
+      "id": "BOMBER",
+      "name": "$ICK ₿ASTARD — AOP Bomber Jacket",
+      "description": "Minimalist all-over-print bomber jacket with pink brush strokes and coordinated trim.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "colors": [
+        "Blush",
+        "Lilac",
+        "Mint",
+        "Powder Blue",
+        "Buttercream",
+        "White",
+        "Black"
+      ],
+      "url": "https://www.printful.com/custom/mens/jackets/all-over-print-bomber-jacket",
+      "placements": "Combined zip front, back, full sleeves, pocket welts and hem.",
+      "variants": [
+        {
+          "sku": "SB-BOMBER-BLUSH-XS",
+          "color": "Blush",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-S",
+          "color": "Blush",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-M",
+          "color": "Blush",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-L",
+          "color": "Blush",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-XL",
+          "color": "Blush",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-2XL",
+          "color": "Blush",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-BLUSH-3XL",
+          "color": "Blush",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-XS",
+          "color": "Lilac",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-S",
+          "color": "Lilac",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-M",
+          "color": "Lilac",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-L",
+          "color": "Lilac",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-XL",
+          "color": "Lilac",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-2XL",
+          "color": "Lilac",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-LILAC-3XL",
+          "color": "Lilac",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-XS",
+          "color": "Mint",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-S",
+          "color": "Mint",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-M",
+          "color": "Mint",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-L",
+          "color": "Mint",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-XL",
+          "color": "Mint",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-2XL",
+          "color": "Mint",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-MINT-3XL",
+          "color": "Mint",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-XS",
+          "color": "Powder Blue",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-S",
+          "color": "Powder Blue",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-M",
+          "color": "Powder Blue",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-L",
+          "color": "Powder Blue",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-XL",
+          "color": "Powder Blue",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-2XL",
+          "color": "Powder Blue",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-POWDER-BLUE-3XL",
+          "color": "Powder Blue",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-XS",
+          "color": "Buttercream",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-S",
+          "color": "Buttercream",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-M",
+          "color": "Buttercream",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-L",
+          "color": "Buttercream",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-XL",
+          "color": "Buttercream",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-2XL",
+          "color": "Buttercream",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-BUTTERCREAM-3XL",
+          "color": "Buttercream",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-XS",
+          "color": "White",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-S",
+          "color": "White",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-M",
+          "color": "White",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-L",
+          "color": "White",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-XL",
+          "color": "White",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-2XL",
+          "color": "White",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-WHITE-3XL",
+          "color": "White",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-XS",
+          "color": "Black",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-S",
+          "color": "Black",
+          "size": "S"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-M",
+          "color": "Black",
+          "size": "M"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-L",
+          "color": "Black",
+          "size": "L"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-XL",
+          "color": "Black",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-2XL",
+          "color": "Black",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-BOMBER-BLACK-3XL",
+          "color": "Black",
+          "size": "3XL"
+        }
+      ],
+      "artworkStatus": "original files pending import",
+      "printfulStatus": "not uploaded"
+    },
+    {
+      "id": "WIND",
+      "name": "$ICK ₿ASTARD — AOP Windbreaker",
+      "description": "Lightweight hooded windbreaker with minimalist chest lettering and coordinated panels.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "colors": [
+        "Blush",
+        "Lilac",
+        "Mint",
+        "Powder Blue",
+        "Buttercream",
+        "White",
+        "Black"
+      ],
+      "url": "https://www.printful.com/custom/products/all/all-over-print-mens-windbreaker",
+      "placements": "Combined front, back, sleeves, zip facing, hood and inner hood.",
+      "variants": [
+        {
+          "sku": "SB-WIND-BLUSH-XS",
+          "color": "Blush",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-S",
+          "color": "Blush",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-M",
+          "color": "Blush",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-L",
+          "color": "Blush",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-XL",
+          "color": "Blush",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-2XL",
+          "color": "Blush",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-BLUSH-3XL",
+          "color": "Blush",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-LILAC-XS",
+          "color": "Lilac",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-LILAC-S",
+          "color": "Lilac",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-LILAC-M",
+          "color": "Lilac",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-LILAC-L",
+          "color": "Lilac",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-LILAC-XL",
+          "color": "Lilac",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-LILAC-2XL",
+          "color": "Lilac",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-LILAC-3XL",
+          "color": "Lilac",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-MINT-XS",
+          "color": "Mint",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-MINT-S",
+          "color": "Mint",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-MINT-M",
+          "color": "Mint",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-MINT-L",
+          "color": "Mint",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-MINT-XL",
+          "color": "Mint",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-MINT-2XL",
+          "color": "Mint",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-MINT-3XL",
+          "color": "Mint",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-XS",
+          "color": "Powder Blue",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-S",
+          "color": "Powder Blue",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-M",
+          "color": "Powder Blue",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-L",
+          "color": "Powder Blue",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-XL",
+          "color": "Powder Blue",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-2XL",
+          "color": "Powder Blue",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-POWDER-BLUE-3XL",
+          "color": "Powder Blue",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-XS",
+          "color": "Buttercream",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-S",
+          "color": "Buttercream",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-M",
+          "color": "Buttercream",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-L",
+          "color": "Buttercream",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-XL",
+          "color": "Buttercream",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-2XL",
+          "color": "Buttercream",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-BUTTERCREAM-3XL",
+          "color": "Buttercream",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-WHITE-XS",
+          "color": "White",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-WHITE-S",
+          "color": "White",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-WHITE-M",
+          "color": "White",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-WHITE-L",
+          "color": "White",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-WHITE-XL",
+          "color": "White",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-WHITE-2XL",
+          "color": "White",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-WHITE-3XL",
+          "color": "White",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-WIND-BLACK-XS",
+          "color": "Black",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-WIND-BLACK-S",
+          "color": "Black",
+          "size": "S"
+        },
+        {
+          "sku": "SB-WIND-BLACK-M",
+          "color": "Black",
+          "size": "M"
+        },
+        {
+          "sku": "SB-WIND-BLACK-L",
+          "color": "Black",
+          "size": "L"
+        },
+        {
+          "sku": "SB-WIND-BLACK-XL",
+          "color": "Black",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-WIND-BLACK-2XL",
+          "color": "Black",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-WIND-BLACK-3XL",
+          "color": "Black",
+          "size": "3XL"
+        }
+      ],
+      "artworkStatus": "original files pending import",
+      "printfulStatus": "not uploaded"
+    },
+    {
+      "id": "HOOD",
+      "name": "$ICK ₿ASTARD — Recycled AOP Hoodie",
+      "description": "Minimalist all-over-print hoodie with tonal brush marks on the left forearm.",
+      "sizes": [
+        "2XS",
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL",
+        "4XL",
+        "5XL",
+        "6XL"
+      ],
+      "colors": [
+        "Blush",
+        "Lilac",
+        "Mint",
+        "Powder Blue",
+        "Buttercream",
+        "White",
+        "Black"
+      ],
+      "url": "https://www.printful.com/custom/collections/sportswear/all-over-print-recycled-unisex-hoodie",
+      "placements": "Seven placements including pocket, hood and inner neck panel.",
+      "variants": [
+        {
+          "sku": "SB-HOOD-BLUSH-2XS",
+          "color": "Blush",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-XS",
+          "color": "Blush",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-S",
+          "color": "Blush",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-M",
+          "color": "Blush",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-L",
+          "color": "Blush",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-XL",
+          "color": "Blush",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-2XL",
+          "color": "Blush",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-3XL",
+          "color": "Blush",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-4XL",
+          "color": "Blush",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-5XL",
+          "color": "Blush",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-BLUSH-6XL",
+          "color": "Blush",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-2XS",
+          "color": "Lilac",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-XS",
+          "color": "Lilac",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-S",
+          "color": "Lilac",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-M",
+          "color": "Lilac",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-L",
+          "color": "Lilac",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-XL",
+          "color": "Lilac",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-2XL",
+          "color": "Lilac",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-3XL",
+          "color": "Lilac",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-4XL",
+          "color": "Lilac",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-5XL",
+          "color": "Lilac",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-LILAC-6XL",
+          "color": "Lilac",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-2XS",
+          "color": "Mint",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-MINT-XS",
+          "color": "Mint",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-MINT-S",
+          "color": "Mint",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-MINT-M",
+          "color": "Mint",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-MINT-L",
+          "color": "Mint",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-MINT-XL",
+          "color": "Mint",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-2XL",
+          "color": "Mint",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-3XL",
+          "color": "Mint",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-4XL",
+          "color": "Mint",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-5XL",
+          "color": "Mint",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-MINT-6XL",
+          "color": "Mint",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-2XS",
+          "color": "Powder Blue",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-XS",
+          "color": "Powder Blue",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-S",
+          "color": "Powder Blue",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-M",
+          "color": "Powder Blue",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-L",
+          "color": "Powder Blue",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-XL",
+          "color": "Powder Blue",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-2XL",
+          "color": "Powder Blue",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-3XL",
+          "color": "Powder Blue",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-4XL",
+          "color": "Powder Blue",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-5XL",
+          "color": "Powder Blue",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-POWDER-BLUE-6XL",
+          "color": "Powder Blue",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-2XS",
+          "color": "Buttercream",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-XS",
+          "color": "Buttercream",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-S",
+          "color": "Buttercream",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-M",
+          "color": "Buttercream",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-L",
+          "color": "Buttercream",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-XL",
+          "color": "Buttercream",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-2XL",
+          "color": "Buttercream",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-3XL",
+          "color": "Buttercream",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-4XL",
+          "color": "Buttercream",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-5XL",
+          "color": "Buttercream",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-BUTTERCREAM-6XL",
+          "color": "Buttercream",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-2XS",
+          "color": "White",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-XS",
+          "color": "White",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-S",
+          "color": "White",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-M",
+          "color": "White",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-L",
+          "color": "White",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-XL",
+          "color": "White",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-2XL",
+          "color": "White",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-3XL",
+          "color": "White",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-4XL",
+          "color": "White",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-5XL",
+          "color": "White",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-WHITE-6XL",
+          "color": "White",
+          "size": "6XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-2XS",
+          "color": "Black",
+          "size": "2XS"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-XS",
+          "color": "Black",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-S",
+          "color": "Black",
+          "size": "S"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-M",
+          "color": "Black",
+          "size": "M"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-L",
+          "color": "Black",
+          "size": "L"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-XL",
+          "color": "Black",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-2XL",
+          "color": "Black",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-3XL",
+          "color": "Black",
+          "size": "3XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-4XL",
+          "color": "Black",
+          "size": "4XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-5XL",
+          "color": "Black",
+          "size": "5XL"
+        },
+        {
+          "sku": "SB-HOOD-BLACK-6XL",
+          "color": "Black",
+          "size": "6XL"
+        }
+      ],
+      "artworkStatus": "original files pending import",
+      "printfulStatus": "not uploaded"
+    },
+    {
+      "id": "TEE",
+      "name": "$ICK ₿ASTARD — AOP Crew Neck T-Shirt",
+      "description": "Minimalist crew neck with cream chest ring, rear crown and left sleeve brush detail.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "colors": [
+        "Blush",
+        "Lilac",
+        "Mint",
+        "Powder Blue",
+        "Buttercream",
+        "White",
+        "Black"
+      ],
+      "url": "https://www.printful.com/custom/mens/all-over-shirts/all-over-print-mens-crew-neck",
+      "placements": "Front including collar, back and both complete sleeves.",
+      "variants": [
+        {
+          "sku": "SB-TEE-BLUSH-XS",
+          "color": "Blush",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-BLUSH-S",
+          "color": "Blush",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-BLUSH-M",
+          "color": "Blush",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-BLUSH-L",
+          "color": "Blush",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-BLUSH-XL",
+          "color": "Blush",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-BLUSH-2XL",
+          "color": "Blush",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-LILAC-XS",
+          "color": "Lilac",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-LILAC-S",
+          "color": "Lilac",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-LILAC-M",
+          "color": "Lilac",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-LILAC-L",
+          "color": "Lilac",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-LILAC-XL",
+          "color": "Lilac",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-LILAC-2XL",
+          "color": "Lilac",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-MINT-XS",
+          "color": "Mint",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-MINT-S",
+          "color": "Mint",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-MINT-M",
+          "color": "Mint",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-MINT-L",
+          "color": "Mint",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-MINT-XL",
+          "color": "Mint",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-MINT-2XL",
+          "color": "Mint",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-XS",
+          "color": "Powder Blue",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-S",
+          "color": "Powder Blue",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-M",
+          "color": "Powder Blue",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-L",
+          "color": "Powder Blue",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-XL",
+          "color": "Powder Blue",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-POWDER-BLUE-2XL",
+          "color": "Powder Blue",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-XS",
+          "color": "Buttercream",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-S",
+          "color": "Buttercream",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-M",
+          "color": "Buttercream",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-L",
+          "color": "Buttercream",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-XL",
+          "color": "Buttercream",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-BUTTERCREAM-2XL",
+          "color": "Buttercream",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-WHITE-XS",
+          "color": "White",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-WHITE-S",
+          "color": "White",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-WHITE-M",
+          "color": "White",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-WHITE-L",
+          "color": "White",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-WHITE-XL",
+          "color": "White",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-WHITE-2XL",
+          "color": "White",
+          "size": "2XL"
+        },
+        {
+          "sku": "SB-TEE-BLACK-XS",
+          "color": "Black",
+          "size": "XS"
+        },
+        {
+          "sku": "SB-TEE-BLACK-S",
+          "color": "Black",
+          "size": "S"
+        },
+        {
+          "sku": "SB-TEE-BLACK-M",
+          "color": "Black",
+          "size": "M"
+        },
+        {
+          "sku": "SB-TEE-BLACK-L",
+          "color": "Black",
+          "size": "L"
+        },
+        {
+          "sku": "SB-TEE-BLACK-XL",
+          "color": "Black",
+          "size": "XL"
+        },
+        {
+          "sku": "SB-TEE-BLACK-2XL",
+          "color": "Black",
+          "size": "2XL"
+        }
+      ],
+      "artworkStatus": "original files pending import",
+      "printfulStatus": "not uploaded"
+    }
+  ]
+}
